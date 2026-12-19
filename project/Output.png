@@ -1,0 +1,30 @@
+```text
+--- MAIN MENU ---
+1. Add Student
+2. Search Student
+3. Modify Student
+4. Delete Student
+5. Add Result
+6. Search Result
+7. Add Class
+8. Display Class
+9. Modify Class
+10. Delete Class
+11. Exit
+
+Enter your choice (1-11): 1
+Give rollno: 101
+Give name: Ali
+Give marks: 85
+Student added
+
+Enter your choice (1-11): 2
+1. Rollno  2. Name: 1
+Enter rollno or name: 101
+Rollno: 101
+Name: Ali
+Marks: 85
+
+Enter your choice (1-11): 11
+Exiting...
+```
