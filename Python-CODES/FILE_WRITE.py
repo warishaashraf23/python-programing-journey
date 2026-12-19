@@ -1,0 +1,8 @@
+f1=open("product.txt","at")
+r=int(input("Give Pid"))
+l= (input("Give Pname"))
+j=int(input("Give Qty"))
+f1.write(str(r)+"\n")
+f1.write( l+"\n")
+f1.write(str(j)+"\n")
+f1.close()
